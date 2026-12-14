@@ -1,6 +1,8 @@
 # Cyber-Brain V28.4.3 Ambiguity-Safe Research PoC
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25142574.svg)](https://doi.org/10.5281/zenodo.25142574)
+[![Technical Report DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25142574.svg)](https://doi.org/10.5281/zenodo.25142574)
+[![Model DOI](https://img.shields.io/badge/HF%20Model%20DOI-10.57967%2Fhf%2F12422-FFD21E?logo=huggingface&logoColor=black)](https://doi.org/10.57967/hf/12422)
+[![GitHub Code](https://img.shields.io/badge/GitHub-cyber--brain--v28--poc-181717?logo=github)](https://github.com/sciefylab/cyber-brain-v28-poc)
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-blue.svg)](https://polyformproject.org/licenses/noncommercial/1.0.0)
 
 **Cyber-Brain V28.4.3** is a controlled research proof-of-concept for a compact hybrid language-model architecture that combines a Dual-Brain routing concept, fixed-slot modular experts, an immutable safety guard, selective multi-timescale recurrent state, bounded dynamic temperature, ambiguity-safe reverse-indexed exact copy, and deterministic integer arithmetic.
