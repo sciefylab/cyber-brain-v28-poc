@@ -1,0 +1,63 @@
+Cyber-Brain V28.4.3 Ambiguity-Safe Selector PoC
+================================================================================
+Project maturity    : proof_of_concept
+Purpose             : paper, architecture research, controlled evaluation
+Production ready    : NO
+Architecture        : CyberBrainV28_4ExactCopyArithmeticPoC
+Single architecture : YES
+Device              : cuda
+Mode                : infer
+================================================================================
+{
+  "project_maturity": "proof_of_concept",
+  "production_ready": false,
+  "architecture": "CyberBrainV28_4ExactCopyArithmeticPoC",
+  "single_architecture": true,
+  "status": "accepted",
+  "reason": null,
+  "selected_expert": 2,
+  "expert_name": "detail_knowledge",
+  "confidence": 0.9999997019767761,
+  "route_margin": 0.999999463558197,
+  "intent_confidence": 0.9998226761817932,
+  "intent_expert_compatible": true,
+  "raw_selected_expert": 2,
+  "selected_intent": 5,
+  "selected_intent_name": "exact_extraction",
+  "intent_resolution": "reverse_index_exact_override",
+  "checkpoint_sha256": "ac132f9159f6f6d637d832143e118d11d4c1f9cd996fb73c3ad761ddf0e73796",
+  "guard_sha256": "95b210e25ffe1ed763d484d0b6b7de9c7d94f3e01655562da751efbcc8764ca8",
+  "reverse_index": {
+    "accepted": true,
+    "reason": null,
+    "acceptance_path": "standard",
+    "cue_profile": {
+      "structured_identifier": false,
+      "strong_positive_cue": false,
+      "explicit_negative_cue": false,
+      "explicit_exact_request": true
+    },
+    "confidence": 0.9967238343319561,
+    "margin": 4.0,
+    "minimum_confidence": 0.72,
+    "minimum_margin": 1.0,
+    "char_start": 14,
+    "char_end": 18,
+    "text": "8472",
+    "candidate_count": 1,
+    "direction": "right_to_left",
+    "persistent_memory_added": false,
+    "token_start": 3,
+    "token_end": 6,
+    "token_ids": [
+      6636,
+      12707,
+      44
+    ]
+  },
+  "decoding_mode": "reverse_index_direct_copy",
+  "persistent_memory_added": false,
+  "text": "8472",
+  "generated_tokens": 3,
+  "throughput_tokens_sec": null
+}

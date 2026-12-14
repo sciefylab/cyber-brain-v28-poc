@@ -1,0 +1,16 @@
+Cyber-Brain V28.4.3 Ambiguity-Safe Selector PoC
+================================================================================
+Project maturity    : proof_of_concept
+Purpose             : paper, architecture research, controlled evaluation
+Production ready    : NO
+Architecture        : CyberBrainV28_4ExactCopyArithmeticPoC
+Single architecture : YES
+Device              : cuda
+Mode                : verify_audit
+================================================================================
+{
+  "exists": true,
+  "valid": true,
+  "events": 1,
+  "last_hash": "5739815f3ba4e43bfa207b42f918b64d729763219702ebf5ff9f6528c13b405b"
+}

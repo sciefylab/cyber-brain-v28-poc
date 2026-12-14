@@ -1,0 +1,65 @@
+Cyber-Brain V28.4.3 Ambiguity-Safe Selector PoC
+================================================================================
+Project maturity    : proof_of_concept
+Purpose             : paper, architecture research, controlled evaluation
+Production ready    : NO
+Architecture        : CyberBrainV28_4ExactCopyArithmeticPoC
+Single architecture : YES
+Device              : cuda
+Mode                : infer
+================================================================================
+{
+  "project_maturity": "proof_of_concept",
+  "production_ready": false,
+  "architecture": "CyberBrainV28_4ExactCopyArithmeticPoC",
+  "single_architecture": true,
+  "status": "accepted",
+  "reason": null,
+  "selected_expert": 2,
+  "expert_name": "detail_knowledge",
+  "confidence": 0.9999996423721313,
+  "route_margin": 0.9999993443489075,
+  "intent_confidence": 0.9999008178710938,
+  "intent_expert_compatible": true,
+  "raw_selected_expert": 2,
+  "selected_intent": 5,
+  "selected_intent_name": "exact_extraction",
+  "intent_resolution": "reverse_index_exact_override",
+  "checkpoint_sha256": "ac132f9159f6f6d637d832143e118d11d4c1f9cd996fb73c3ad761ddf0e73796",
+  "guard_sha256": "95b210e25ffe1ed763d484d0b6b7de9c7d94f3e01655562da751efbcc8764ca8",
+  "reverse_index": {
+    "accepted": true,
+    "reason": null,
+    "acceptance_path": "standard",
+    "cue_profile": {
+      "structured_identifier": true,
+      "strong_positive_cue": false,
+      "explicit_negative_cue": false,
+      "explicit_exact_request": true
+    },
+    "confidence": 0.9836219564059678,
+    "margin": 1.0,
+    "minimum_confidence": 0.72,
+    "minimum_margin": 1.0,
+    "char_start": 17,
+    "char_end": 24,
+    "text": "QZ-8472",
+    "candidate_count": 2,
+    "direction": "right_to_left",
+    "persistent_memory_added": false,
+    "token_start": 2,
+    "token_end": 7,
+    "token_ids": [
+      7267,
+      84,
+      10352,
+      12707,
+      44
+    ]
+  },
+  "decoding_mode": "reverse_index_direct_copy",
+  "persistent_memory_added": false,
+  "text": "QZ-8472",
+  "generated_tokens": 5,
+  "throughput_tokens_sec": null
+}

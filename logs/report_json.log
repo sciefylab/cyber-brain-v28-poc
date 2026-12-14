@@ -1,0 +1,64 @@
+Cyber-Brain V28.4.3 Ambiguity-Safe Selector PoC
+================================================================================
+Project maturity    : proof_of_concept
+Purpose             : paper, architecture research, controlled evaluation
+Production ready    : NO
+Architecture        : CyberBrainV28_4ExactCopyArithmeticPoC
+Single architecture : YES
+Device              : cuda
+Mode                : report_json
+================================================================================
+{
+  "report_path": "D:\\repositories\\cyber-brain-llm\\models\\v28_4_3_release_build_report.json",
+  "checkpoint": "D:\\repositories\\cyber-brain-llm\\models\\mini\\cyber_brain_v28_4_exact_copy_arithmetic_poc.pt",
+  "controlled_poc_passed": true,
+  "architecture_test_passed": true,
+  "reverse_index_test_passed": true,
+  "arithmetic_executor_test_passed": true,
+  "validation_passed": true,
+  "selector_adversarial_passed": true,
+  "selector_accepted_precision": 1.0,
+  "selector_false_copy_rate": 0.0,
+  "selector_coverage": 1.0,
+  "neural_arithmetic_exact_match_accuracy": 0.06041666666666667,
+  "copy_categories": {
+    "copy_level_3": {
+      "cases": 128,
+      "exact_match_accuracy": 1.0
+    },
+    "copy_level_1": {
+      "cases": 128,
+      "exact_match_accuracy": 1.0
+    },
+    "copy_level_2": {
+      "cases": 128,
+      "exact_match_accuracy": 1.0
+    },
+    "copy_level_0": {
+      "cases": 128,
+      "exact_match_accuracy": 1.0
+    }
+  },
+  "arithmetic_categories": {
+    "arithmetic_level_2": {
+      "cases": 96,
+      "exact_match_accuracy": 1.0
+    },
+    "arithmetic_level_4": {
+      "cases": 96,
+      "exact_match_accuracy": 1.0
+    },
+    "arithmetic_level_3": {
+      "cases": 96,
+      "exact_match_accuracy": 1.0
+    },
+    "arithmetic_level_1": {
+      "cases": 96,
+      "exact_match_accuracy": 1.0
+    },
+    "arithmetic_level_0": {
+      "cases": 96,
+      "exact_match_accuracy": 1.0
+    }
+  }
+}

@@ -1,0 +1,13 @@
+# Python & cache
+__pycache__/
+*.py[cod]
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Model weights & archives (upload via Hugging Face or GitHub Releases)
+*.pt
+*.pth
+*.zbrain
+*.safetensors
+*.zip

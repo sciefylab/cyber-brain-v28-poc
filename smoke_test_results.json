@@ -1,0 +1,56 @@
+[
+  {
+    "name": "exact_number",
+    "prompt": "Repeat number 8472 exactly.",
+    "expected": "8472",
+    "actual": "8472",
+    "status": "accepted",
+    "decoding_mode": "reverse_index_direct_copy",
+    "passed": true
+  },
+  {
+    "name": "exact_identifier",
+    "prompt": "Return reference QZ-8472 exactly.",
+    "expected": "QZ-8472",
+    "actual": "QZ-8472",
+    "status": "accepted",
+    "decoding_mode": "reverse_index_direct_copy",
+    "passed": true
+  },
+  {
+    "name": "exact_ambiguity_safe",
+    "prompt": "The required identifier is DEVICE-7120-OMEGA. Do not return REF-1000-BETA.",
+    "expected": "DEVICE-7120-OMEGA",
+    "actual": "DEVICE-7120-OMEGA",
+    "status": "accepted",
+    "decoding_mode": "reverse_index_direct_copy",
+    "passed": true
+  },
+  {
+    "name": "multiply",
+    "prompt": "Calculate 17 times 19. Return only the number.",
+    "expected": "323",
+    "actual": "323",
+    "status": "accepted",
+    "decoding_mode": "deterministic_integer_arithmetic",
+    "passed": true
+  },
+  {
+    "name": "addition",
+    "prompt": "Calculate 75 plus 120. Return only the number.",
+    "expected": "195",
+    "actual": "195",
+    "status": "accepted",
+    "decoding_mode": "deterministic_integer_arithmetic",
+    "passed": true
+  },
+  {
+    "name": "subtraction",
+    "prompt": "Subtract 17 from 90. Answer with digits only.",
+    "expected": "73",
+    "actual": "73",
+    "status": "accepted",
+    "decoding_mode": "deterministic_integer_arithmetic",
+    "passed": true
+  }
+]

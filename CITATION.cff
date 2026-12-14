@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use Cyber-Brain V28 or this PoC in your research, please cite the technical report below."
+title: "Cyber-Brain V28.4.3: Ambiguity-Safe Research PoC"
+version: "v28.4.3-research-poc"
+date-released: "2026-12-13"
+authors:
+  - family-names: "Sarino"
+    orcid: "https://orcid.org/0009-0004-0934-6355"
+    affiliation: "Independent Researcher"
+license-url: "https://polyformproject.org/licenses/noncommercial/1.0.0"
+preferred-citation:
+  type: report
+  title: "Cyber-Brain V28: A QKV-Free Dual-Brain Recurrent LLM Architecture with Fail-Closed Hybrid Routing and 200+ TPS Single-Active-Expert Inference on 4 GiB Consumer GPUs"
+  authors:
+    - family-names: "Sarino"
+      orcid: "https://orcid.org/0009-0004-0934-6355"
+      affiliation: "Independent Researcher"
+  year: 2026
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.25142574"

@@ -1,0 +1,26 @@
+{
+  "architecture": "CyberBrainV28_4ExactCopyArithmeticPoC",
+  "checkpoint_sha256": "ac132f9159f6f6d637d832143e118d11d4c1f9cd996fb73c3ad761ddf0e73796",
+  "checkpoint_step": 16001,
+  "controlled_poc_passed": true,
+  "generated_utc": "2026-10-15T13:41:05.034578+00:00",
+  "hashes": {
+    "MODEL_CARD.md": "4366242f1726beb8642a72306da42a7b042a5a5cc8d7c7b5d4999a7f282b5644",
+    "README.md": "d11cd7b101ab736aec031af3c0ee2934792e141f437713dd8e2a95523e535ed3",
+    "RELEASE_CHECKLIST.md": "d86cecab11ba5f5ea241b0ec320a479432d36441f3d1cde44ab3952f72bd14ed",
+    "RELEASE_NOTES.md": "bfb5a2125ec7fcf5cdebf54b78af8cb8e18581fba279274d58e4cbd0a98b6b06",
+    "cell_0z_v14_3_v28_4_ambiguity_safe_selector_FULL.py": "75f3b8da7f8dd8da74feb3976c2ec27ccd5d336e95bfd4c79c8c4e85d320eeea",
+    "cyber_brain_v28_4_3_step16001_research_poc.pt": "ac132f9159f6f6d637d832143e118d11d4c1f9cd996fb73c3ad761ddf0e73796",
+    "cyber_brain_v28_4_poc_manifest.json": "522e0fd5297613e2474596b285cd6b467a4c0e48004c34f24013ad4a3bef7f7d",
+    "smoke_test_results.json": "9efb3b1d43ceb7b16dc8474507f11f3c70ae2c19d0e69425431284dfdeb485bd",
+    "tokenizer_lcb_4096_v11.json": "da01c83dd4a089db83748350c795135718d451710a270d83ebbfc613d82ba8ea",
+    "v28_4_3_step16001_full_report.json": "a07e233627dd06e743831ba40f4fd153bd36695327a623947d94c9e0df92c983"
+  },
+  "neural_arithmetic_exact_match_accuracy": 0.06041666666666667,
+  "production_ready": false,
+  "project_maturity": "proof_of_concept",
+  "release": "v28.4.3-research-poc",
+  "selector_accepted_precision": 1.0,
+  "selector_coverage": 1.0,
+  "selector_false_copy_rate": 0.0
+}

@@ -1,0 +1,40 @@
+Cyber-Brain V28.4.3 Ambiguity-Safe Selector PoC
+================================================================================
+Project maturity    : proof_of_concept
+Purpose             : paper, architecture research, controlled evaluation
+Production ready    : NO
+Architecture        : CyberBrainV28_4ExactCopyArithmeticPoC
+Single architecture : YES
+Device              : cuda
+Mode                : manifest
+================================================================================
+{
+  "project_name": "Cyber-Brain V28.4.3 Ambiguity-Safe Selector PoC",
+  "project_maturity": "proof_of_concept",
+  "purpose": [
+    "paper",
+    "architecture_research",
+    "controlled_evaluation"
+  ],
+  "production_ready": false,
+  "architecture": "CyberBrainV28_4ExactCopyArithmeticPoC",
+  "single_architecture": true,
+  "modularity": "four fixed PoC expert slots",
+  "temperature": "hybrid bounded hemisphere + expert base + prompt delta",
+  "checkpoint": "D:\\repositories\\cyber-brain-llm\\models\\mini\\cyber_brain_v28_4_exact_copy_arithmetic_poc.pt",
+  "checkpoint_sha256": "ac132f9159f6f6d637d832143e118d11d4c1f9cd996fb73c3ad761ddf0e73796",
+  "guard_sha256": "95b210e25ffe1ed763d484d0b6b7de9c7d94f3e01655562da751efbcc8764ca8",
+  "expert_sha256": {
+    "0": "3e4224b6aa1ed5fab13510d7a2993463e6be07597a466e27af2df523613ad4cc",
+    "1": "5939871a2be2529236c9fcb09bd675676f2c60f360ab8dc9d585c20118a4424f",
+    "2": "b3ff329c32f9591807395b4ff437e2a2261a1fdcaea3e97c9bd02f005c9d8665",
+    "3": "365ce4ab01bb459ff628b489b5df5ffdfb0f4ef326d791b3f1530b79de109b66"
+  },
+  "limitations": [
+    "Not a turnkey production service.",
+    "Not qualified for autonomous security decisions.",
+    "Fixed-slot expert modularity only.",
+    "Controlled evaluation does not establish broad generalization.",
+    "Explicit intent labeling and SQL-confidence tuning are experimental PoC mechanisms."
+  ]
+}
