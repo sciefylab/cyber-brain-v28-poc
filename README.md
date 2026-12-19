@@ -14,6 +14,15 @@
 > **Checkpoint step:** `16001`  
 > **Architecture:** `CyberBrainV28_4ExactCopyArithmeticPoC`
 
+## Demo Video: 2B Model — 200+ TPS on 4 GiB GPU
+
+Quick benchmark demo showing the **Cyber-Brain V28 (2B)** QKV-free Dual-Brain recurrent architecture running at **200+ TPS** within a **4 GiB VRAM** consumer GPU envelope. For full audit methodology and telemetry logs, see the Zenodo technical report (`DOI: 10.5281/zenodo.25142574`).
+
+[![Watch Demo on X](https://img.shields.io/badge/Watch%20Demo%20Video-X%20(2B%20%7C%20200%2B%20TPS%20%7C%204GB%20GPU)-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/satutechco/status/2134296987852009858/video/1)
+
+
+> **Note on artifacts:** This repository hosts the **V28.4.3 Ambiguity-Safe Research PoC** (checkpoint step `16001`) alongside the architectural documentation. Peak fused W8A16 `200+ TPS` throughput benchmarks for the **2B** configuration are documented in the Zenodo technical report (`DOI: 10.5281/zenodo.25142574`).
+
 ---
 
 ## 1. Project goal
@@ -747,4 +756,21 @@ Record the following with a paper or public artifact:
 - limitations;
 - distinction between neural prediction and deterministic system output.
 
-Add the repository's chosen license before public distribution.
+---
+
+## 24. License & Citation
+
+This repository and its public research artifacts are released under **PolyForm Noncommercial 1.0.0**. Commercial use, integration into paid products, or internal corporate deployment requires a separate commercial license from the author.
+
+- **Technical Report (Zenodo DOI):** https://doi.org/10.5281/zenodo.25142574
+- **Model Card (Hugging Face DOI):** https://doi.org/10.57967/hf/12422
+- **ORCID:** `0009-0004-0934-6355`
+
+## 25. Support / Dukungan
+
+If you find **Cyber-Brain V28** helpful, you can optionally support the author's independent research via:
+
+- **International:** [Ko-fi (sciefylab)](https://ko-fi.com/sciefylab)
+- **Indonesia:** [Saweria (sciefylab)](https://saweria.co/sciefylab)
+
+*Support is strictly voluntary and does not grant commercial usage rights under PolyForm Noncommercial 1.0.0.*
